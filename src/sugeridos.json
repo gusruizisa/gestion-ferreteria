@@ -1,0 +1,1010 @@
+[
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Cemento de albañilería",
+  "unidad_texto": "Bolsa 25 kg",
+  "unidad": "bolsa",
+  "nota": null
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Cemento portland / uso general",
+  "unidad_texto": "Bolsa 25 kg",
+  "unidad": "bolsa",
+  "nota": null
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Cal hidratada",
+  "unidad_texto": "Bolsa 25 kg",
+  "unidad": "bolsa",
+  "nota": null
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Cal aérea / en pasta",
+  "unidad_texto": "Bolsa o balde",
+  "unidad": "bolsa",
+  "nota": null
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Fino para revoque",
+  "unidad_texto": "Bolsa",
+  "unidad": "bolsa",
+  "nota": null
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Yeso",
+  "unidad_texto": "Bolsa",
+  "unidad": "bolsa",
+  "nota": null
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Cemento de fragüe rapido",
+  "unidad_texto": "Bolsa o kg",
+  "unidad": "bolsa",
+  "nota": null
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Arena fina",
+  "unidad_texto": "m³ / bolsón / carretilla",
+  "unidad": "m3",
+  "nota": "Anotar cómo lo venden"
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Arena gruesa",
+  "unidad_texto": "m³ / bolsón / carretilla",
+  "unidad": "m3",
+  "nota": null
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Ripio / canto rodado",
+  "unidad_texto": "m³ / bolsón",
+  "unidad": "m3",
+  "nota": null
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Piedra partida",
+  "unidad_texto": "m³ / bolsón",
+  "unidad": "m3",
+  "nota": null
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Polvo de ladrillo",
+  "unidad_texto": "m³ / bolsa",
+  "unidad": "bolsa",
+  "nota": null
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Pegamento para cerámicos",
+  "unidad_texto": "Bolsa 25 o 30 kg",
+  "unidad": "bolsa",
+  "nota": "Confirmado que SÍ se vende"
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Pastina",
+  "unidad_texto": "kg / bolsa",
+  "unidad": "bolsa",
+  "nota": null
+ },
+ {
+  "rubro": "Áridos y aglomerantes",
+  "a_confirmar": false,
+  "nombre": "Hidrófugo en pasta",
+  "unidad_texto": "Balde / kg",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Hierro nervado 4,2 mm",
+  "unidad_texto": "Barra 12 m",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Hierro nervado 6 mm",
+  "unidad_texto": "Barra 12 m",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Hierro nervado 8 mm",
+  "unidad_texto": "Barra 12 m",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Hierro nervado 10 mm",
+  "unidad_texto": "Barra 12 m",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Hierro nervado 12 mm",
+  "unidad_texto": "Barra 12 m",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Hierro nervado 16 mm",
+  "unidad_texto": "Barra 12 m",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Hierro liso 4,2 / 6 mm",
+  "unidad_texto": "Barra 12 m",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Malla sima / electrosoldada",
+  "unidad_texto": "Panel o rollo",
+  "unidad": "rollo",
+  "nota": "Anotar medida y diámetro"
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Estribos armados",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": "Preguntar si los arman ellos"
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Alambre de atar / negro",
+  "unidad_texto": "kg / rollo",
+  "unidad": "rollo",
+  "nota": null
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Perfil C",
+  "unidad_texto": "Barra o metro",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Perfil U / ángulo / planchuela",
+  "unidad_texto": "Barra o metro",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Caño estructural cuadrado",
+  "unidad_texto": "Barra",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Chapa acanalada / sinusoidal",
+  "unidad_texto": "Metro lineal",
+  "unidad": "m",
+  "nota": "Anotar espesor"
+ },
+ {
+  "rubro": "Hierros, mallas y chapas",
+  "a_confirmar": false,
+  "nombre": "Chapa lisa / negra",
+  "unidad_texto": "Plancha",
+  "unidad": "chapa",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Cable unipolar 1,5 mm2",
+  "unidad_texto": "Rollo 100 m / metro",
+  "unidad": "rollo",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Cable unipolar 2,5 mm2",
+  "unidad_texto": "Rollo 100 m / metro",
+  "unidad": "rollo",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Cable unipolar 4 mm2",
+  "unidad_texto": "Rollo 100 m / metro",
+  "unidad": "rollo",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Cable unipolar 6 mm2",
+  "unidad_texto": "Rollo 100 m / metro",
+  "unidad": "rollo",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Cable unipolar 10 mm2",
+  "unidad_texto": "Rollo 100 m / metro",
+  "unidad": "rollo",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Cable tipo taller 2x1,5 / 2x2,5",
+  "unidad_texto": "Metro",
+  "unidad": "m",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Cable subterraneo / preensamblado",
+  "unidad_texto": "Metro",
+  "unidad": "m",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Caño corrugado",
+  "unidad_texto": "Rollo",
+  "unidad": "rollo",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Caja rectangular / octogonal",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Llave de un punto / combinacion",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Toma / modulo / bastidor",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Ficha macho y hembra",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Térmica 10 / 16 / 25 A",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Disyuntor diferencial",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Tablero / gabinete",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Cinta aisladora",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Portalámparas",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Lámpara LED",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": "Anotar qué potencias hay"
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Tubo LED / plafón",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Electricidad",
+  "a_confirmar": false,
+  "nombre": "Zapatilla / prolongador",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Látex interior",
+  "unidad_texto": "4 L / 10 L / 20 L",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Látex exterior",
+  "unidad_texto": "10 L / 20 L",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Látex para cielorraso",
+  "unidad_texto": "4 L / 20 L",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Esmalte sintético",
+  "unidad_texto": "0,5 L / 1 L / 4 L",
+  "unidad": null,
+  "nota": "Esta es la que no te salía el nombre"
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Convertidor de óxido",
+  "unidad_texto": "1 L / 4 L",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Antióxido",
+  "unidad_texto": "1 L / 4 L",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Fijador / sellador",
+  "unidad_texto": "4 L / 10 L",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Enduido plástico",
+  "unidad_texto": "kg / balde",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Membrana en pasta",
+  "unidad_texto": "Balde 20 kg",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Pintura para pisos / piletas",
+  "unidad_texto": "4 L",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Aguarrás / thinner / diluyente",
+  "unidad_texto": "1 L / 4 L",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Entonador / tinta universal",
+  "unidad_texto": "Pomo",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Pincel",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": "Anotar medidas que hay"
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Rodillo + funda",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Bandeja para rodillo",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Cinta de papel / enmascarar",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Lija",
+  "unidad_texto": "Hoja",
+  "unidad": null,
+  "nota": "Anotar granos"
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Espátula",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Masilla para madera",
+  "unidad_texto": "Pote",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Pinturería",
+  "a_confirmar": false,
+  "nombre": "Removedor",
+  "unidad_texto": "1 L",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Pala ancha / de punta",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Cuchara de albañil",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Fratacho / llana",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Balde de albañil",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Carretilla",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Nivel",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Plomada / escuadra",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Cinta métrica",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Hilo de albañil",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Maza / maceta / martillo",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Cortafierro / puntero",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Arco de sierra y hojas",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Pinza / alicate / pela cables",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Destornilladores",
+  "unidad_texto": "Unidad / juego",
+  "unidad": "juego",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Llave ajustable / francesa",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Mechas mampostería / metal / madera",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Discos de corte y desbaste",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Amoladora",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": "Confirmar si venden eléctricas"
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Taladro",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": "Confirmar si venden eléctricas"
+ },
+ {
+  "rubro": "Herramientas",
+  "a_confirmar": false,
+  "nombre": "Hormigonera",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": "Confirmar: se vende o se alquila"
+ },
+ {
+  "rubro": "Tornillería y fijaciones",
+  "a_confirmar": false,
+  "nombre": "Tornillo para madera",
+  "unidad_texto": "Unidad / caja",
+  "unidad": "caja",
+  "nota": null
+ },
+ {
+  "rubro": "Tornillería y fijaciones",
+  "a_confirmar": false,
+  "nombre": "Tornillo autoperforante",
+  "unidad_texto": "Unidad / caja",
+  "unidad": "caja",
+  "nota": null
+ },
+ {
+  "rubro": "Tornillería y fijaciones",
+  "a_confirmar": false,
+  "nombre": "Tarugo (varios diámetros)",
+  "unidad_texto": "Unidad / caja",
+  "unidad": "caja",
+  "nota": null
+ },
+ {
+  "rubro": "Tornillería y fijaciones",
+  "a_confirmar": false,
+  "nombre": "Tarugo con tornillo",
+  "unidad_texto": "Unidad / caja",
+  "unidad": "caja",
+  "nota": null
+ },
+ {
+  "rubro": "Tornillería y fijaciones",
+  "a_confirmar": false,
+  "nombre": "Bulón, tuerca y arandela",
+  "unidad_texto": "Unidad / kg",
+  "unidad": "kg",
+  "nota": null
+ },
+ {
+  "rubro": "Tornillería y fijaciones",
+  "a_confirmar": false,
+  "nombre": "Clavos",
+  "unidad_texto": "kg",
+  "unidad": "kg",
+  "nota": null
+ },
+ {
+  "rubro": "Tornillería y fijaciones",
+  "a_confirmar": false,
+  "nombre": "Remaches",
+  "unidad_texto": "Unidad / caja",
+  "unidad": "caja",
+  "nota": null
+ },
+ {
+  "rubro": "Tornillería y fijaciones",
+  "a_confirmar": false,
+  "nombre": "Grampas para cable",
+  "unidad_texto": "Caja",
+  "unidad": "caja",
+  "nota": null
+ },
+ {
+  "rubro": "Tornillería y fijaciones",
+  "a_confirmar": false,
+  "nombre": "Varilla roscada",
+  "unidad_texto": "Barra",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Plomería y agua",
+  "a_confirmar": true,
+  "nombre": "Caño PVC 40 / 63 / 110",
+  "unidad_texto": "Barra",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Plomería y agua",
+  "a_confirmar": true,
+  "nombre": "Caño de termofusión",
+  "unidad_texto": "Barra",
+  "unidad": "barra",
+  "nota": null
+ },
+ {
+  "rubro": "Plomería y agua",
+  "a_confirmar": true,
+  "nombre": "Accesorios PVC: codo, cupla, tee, ramal",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Plomería y agua",
+  "a_confirmar": true,
+  "nombre": "Pegamento para PVC",
+  "unidad_texto": "Pote",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Plomería y agua",
+  "a_confirmar": true,
+  "nombre": "Cinta teflón",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Plomería y agua",
+  "a_confirmar": true,
+  "nombre": "Flexible / conexión",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Plomería y agua",
+  "a_confirmar": true,
+  "nombre": "Llave de paso / esférica",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Plomería y agua",
+  "a_confirmar": true,
+  "nombre": "Sifón / rejilla",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Plomería y agua",
+  "a_confirmar": true,
+  "nombre": "Tanque de agua",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Sanitarios y grifería",
+  "a_confirmar": true,
+  "nombre": "Inodoro y mochila",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": "El brief dice que sí, hay que verificar"
+ },
+ {
+  "rubro": "Sanitarios y grifería",
+  "a_confirmar": true,
+  "nombre": "Bidet",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Sanitarios y grifería",
+  "a_confirmar": true,
+  "nombre": "Lavatorio",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Sanitarios y grifería",
+  "a_confirmar": true,
+  "nombre": "Pileta de cocina",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Sanitarios y grifería",
+  "a_confirmar": true,
+  "nombre": "Canilla de cocina / baño",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Sanitarios y grifería",
+  "a_confirmar": true,
+  "nombre": "Grifería de ducha",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Sanitarios y grifería",
+  "a_confirmar": true,
+  "nombre": "Botiquín / espejo",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Adhesivos, seguridad y varios",
+  "a_confirmar": false,
+  "nombre": "Silicona",
+  "unidad_texto": "Cartucho",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Adhesivos, seguridad y varios",
+  "a_confirmar": false,
+  "nombre": "Poliuretano expandido (espuma)",
+  "unidad_texto": "Aerosol",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Adhesivos, seguridad y varios",
+  "a_confirmar": false,
+  "nombre": "Cola vinílica / de carpintero",
+  "unidad_texto": "kg / pote",
+  "unidad": "kg",
+  "nota": null
+ },
+ {
+  "rubro": "Adhesivos, seguridad y varios",
+  "a_confirmar": false,
+  "nombre": "Cinta de embalar / doble faz",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Adhesivos, seguridad y varios",
+  "a_confirmar": false,
+  "nombre": "Bolsa de escombro / consorcio",
+  "unidad_texto": "Unidad / paquete",
+  "unidad": "paquete",
+  "nota": null
+ },
+ {
+  "rubro": "Adhesivos, seguridad y varios",
+  "a_confirmar": false,
+  "nombre": "Nylon / polietileno",
+  "unidad_texto": "Metro",
+  "unidad": "m",
+  "nota": null
+ },
+ {
+  "rubro": "Adhesivos, seguridad y varios",
+  "a_confirmar": false,
+  "nombre": "Membrana asfáltica en rollo",
+  "unidad_texto": "Rollo",
+  "unidad": "rollo",
+  "nota": "Confirmar si la manejan"
+ },
+ {
+  "rubro": "Adhesivos, seguridad y varios",
+  "a_confirmar": false,
+  "nombre": "Soga / piolin",
+  "unidad_texto": "Metro / rollo",
+  "unidad": "rollo",
+  "nota": null
+ },
+ {
+  "rubro": "Adhesivos, seguridad y varios",
+  "a_confirmar": false,
+  "nombre": "Guantes de trabajo",
+  "unidad_texto": "Par",
+  "unidad": null,
+  "nota": null
+ },
+ {
+  "rubro": "Adhesivos, seguridad y varios",
+  "a_confirmar": false,
+  "nombre": "Barbijo / antiparras",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ },
+ {
+  "rubro": "Adhesivos, seguridad y varios",
+  "a_confirmar": false,
+  "nombre": "Faja lumbar",
+  "unidad_texto": "Unidad",
+  "unidad": "un",
+  "nota": null
+ }
+]

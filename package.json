@@ -1,0 +1,19 @@
+{
+  "name": "gestion-ferreteria",
+  "version": "0.9.0",
+  "private": true,
+  "description": "Sistema de gestión para ferreterías y corralones: stock por sucursal, ventas, cheques, cuentas corrientes y factura electrónica (ARCA). Sin dependencias.",
+  "author": "Gustavo Ruiz Isa",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/seed.js",
+    "backup": "node src/backup.js",
+    "locales": "node src/locales.js",
+    "importar": "node src/importar.js",
+    "test": "node pruebas/todas.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

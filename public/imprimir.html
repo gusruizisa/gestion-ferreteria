@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comprobante — El Manantial</title>
+  <link rel="icon" href="assets/logo-manantial.svg">
+  <link rel="stylesheet" href="imprimir.css">
+</head>
+<body>
+
+<div class="barra-herramientas" id="barra">
+  <button class="btn-imprimir" onclick="window.print()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+    Imprimir o guardar en PDF
+  </button>
+  <button class="btn-volver" onclick="window.close(); history.back();">Volver</button>
+  <span class="ayuda-barra">
+    En el cuadro de impresión, elegí <strong>“Guardar como PDF”</strong> como destino.
+  </span>
+</div>
+
+<div id="hoja"></div>
+
+<script src="qr.js"></script>
+<script src="imprimir.js"></script>
+</body>
+</html>

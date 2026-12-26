@@ -1,0 +1,26 @@
+# Datos del negocio, claves y copias: nunca van al repositorio
+datos/
+*.db
+*.db-shm
+*.db-wal
+*.pem
+*.key
+*.crt
+*.csr
+.env*
+tunel-token.txt
+*.cifrado
+
+# Se generan al usar el sistema
+_registro_arranque.txt
+para-otra-pc/
+importar/
+informes/
+windows/antes.json
+windows/resultado.txt
+
+# Se compilan o se descargan
+ventana/*.exe
+ventana/*.dll
+node_modules/
+*.log

@@ -1,0 +1,12 @@
+COPIAS DE EL MANANTIAL
+
+Los archivos que terminan en .cifrado son copias cerradas con llave. Para abrir una:
+
+1. Instalar Node.js (version LTS) desde https://nodejs.org
+2. Doble clic en ABRIR-COPIA.bat (abre la mas nueva), o arrastrarle encima la que se quiera.
+3. Escribir el codigo de recuperacion: 5 grupos de 5 letras y numeros.
+
+La copia abierta queda en la carpeta "El Manantial recuperado" del usuario de Windows.
+
+El codigo no esta aca a proposito. Esta anotado en papel, y tambien en la PC del
+corralon (node src/clave-copias.js lo muestra). Sin el codigo, la copia no se puede abrir.
